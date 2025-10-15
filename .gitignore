@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Virtual envs
+.venv/
+venv/
+env/
+*.env
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and outputs
+*.log
+*.csv
+*.txt
+*.out
+
+# Model weights / checkpoints (keep only best epoch if needed)
+*.pt
+
+# Data
+data/
+*.zip
+*.tar
+*.tar.gz
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
