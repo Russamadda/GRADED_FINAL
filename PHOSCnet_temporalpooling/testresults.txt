@@ -1,0 +1,6 @@
+PHOSCnet_temporalpooling test results
+Seen acc: 0.7642441124335275
+Unseen acc: 0.7650037984299822
+PHOSCnet_temporalpooling test results
+Seen acc: 0.8283109648012155
+Unseen acc: 0.8219802481640922

@@ -1,4 +1,6 @@
-# Python
+# -------------------------
+# Python cache / bytecode
+# -------------------------
 __pycache__/
 *.py[cod]
 *.pyo
@@ -6,35 +8,49 @@ __pycache__/
 *.so
 *.dll
 
-# Virtual envs
+# -------------------------
+# Virtual environments
+# -------------------------
 .venv/
 venv/
 env/
 *.env
 
+# -------------------------
 # Jupyter / IPython
+# -------------------------
 .ipynb_checkpoints/
 
-# OS
+# -------------------------
+# OS / System
+# -------------------------
 .DS_Store
 Thumbs.db
 
-# Logs and outputs
+# -------------------------
+# Editor / IDE
+# -------------------------
+.vscode/
+.idea/
+*.swp
+
+# -------------------------
+# Logs and results
+# (We keep log.csv and testresults.txt explicitly)
+# -------------------------
 *.log
-*.csv
-*.txt
-*.out
+!log.csv
+!testresults.txt
 
-# Model weights / checkpoints (keep only best epoch if needed)
-*.pt
+# -------------------------
+# Model weights
+# (We want to store them via Git LFS, so do not ignore .pt)
+# -------------------------
 
-# Data
+# -------------------------
+# Data / Datasets
+# -------------------------
 data/
 *.zip
 *.tar
 *.tar.gz
-
-# IDE / editor
-.vscode/
-.idea/
-*.swp

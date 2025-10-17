@@ -7,7 +7,7 @@ python main.py --mode train `
   --model PHOSCnet_temporalpooling `
   --train_csv data/train.csv --train_folder data/train `
   --valid_csv data/valid.csv --valid_folder data/valid `
-  --batch_size 64 --num_workers 0 --epochs 30
+  --batch_size 64 --num_workers 0 --epochs 60
 
 python main.py --mode test `
   --model PHOSCnet_temporalpooling `
